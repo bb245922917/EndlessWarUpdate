@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "version_name": "0.1.7.0",
-  "version_code": 197,
-  "updated": "2026-09-20 01:08:23",
+  "version_name": "0.1.7.1",
+  "version_code": 198,
+  "updated": "2026-09-22 06:01:49",
   "notice": {
     "Name": "1",
-    "详情中文": "版本号:V 0.1.7.0\n1.提高游戏的稳定性；\n2.增加对安卓8.0、安卓9.0的支持：\n3.修复Bug。",
-    "详情英文": "Version: V 0.1.7.0\n1.Improve game stability;\n2.Add support for Android 8.0, Android 9.0:\n3.Fix bugs.",
-    "详情日文": "バージョン:V 0.1.7.0\n1.ゲームの安定性を向上;\n2.Android 8.0, Android 9.0のサポートを追加:\n3.バグを修正.",
-    "详情韩文": "버전:V 0.1.7.0\n1.게임 안정성 향상;\n2.안드로이드 8.0, 안드로이드 9.0 지원 추가:\n3.버그 수정."
+    "详情中文": "版本号:V 0.1.7.1\n1.V 0.1.7.0版本出现重大失误，导致存档位置发生变化，造成存档清空的问题，实际您的存档没丢。这个版本修复了问题，为了表达歉意，本次更新将赠送10万金币和5万钻石。\n2.假如存档没找回来，希望本次补偿能让您的游戏进度回到正轨；\n3.再次表达歉意，对不起，影响您的游戏体验。",
+    "详情英文": "Version: V 0.1.7.1\n1.V 0.1.7.0 had a critical error that changed the save file location, causing save data to be cleared. In fact, your save data was not lost. This version fixes the issue. To express our apology, this update will grant 100,000 Gold and 50,000 Diamonds.\n2.If your save data is not recovered, we hope this compensation can get your game progress back on track;\n3.We apologize again. Sorry for affecting your game experience.",
+    "详情日文": "バージョン:V 0.1.7.1\n1.V 0.1.7.0バージョンで重大なミスが発生し、セーブデータの位置が変更され、セーブデータが消去される問題が発生しました。実際にはあなたのセーブデータは失われていません。このバージョンで問題を修正しました。お詫びとして、今回のアップデートで10万ゴールドと5万ダイヤを贈呈します。\n2.もしセーブデータが復元できなかった場合、今回の補償であなたのゲーム進行が正常に戻ることを願っています;\n3.改めてお詫び申し上げます。申し訳ありません。ゲーム体験に影響を与えました。",
+    "详情韩文": "버전:V 0.1.7.1\n1.V 0.1.7.0 버전에서 중대한 실수가 발생하여 세이브 위치가 변경되고 세이브가 초기화되는 문제가 발생했습니다. 실제로 당신의 세이브는 사라지지 않았습니다. 이 버전에서 문제를 수정했습니다. 사과의 의미로, 이번 업데이트에서 10만 골드와 5만 다이아를 지급합니다.\n2.만약 세이브를 되찾지 못했다면, 이번 보상으로 게임 진행이 정상 궤도로 돌아오길 바랍니다;\n3.다시 한 번 사과드립니다. 죄송합니다. 게임 경험에 영향을 주었습니다."
   },
   "rewards": [
     {
       "ID": "3",
       "奖励名称": "金币",
-      "奖励数量": 6666
+      "奖励数量": 100000
     },
     {
       "ID": "4",
       "奖励名称": "钻石",
-      "奖励数量": 888
+      "奖励数量": 50000
     }
   ]
 }
