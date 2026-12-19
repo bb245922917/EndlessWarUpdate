@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "version_name": "V 0.1.7.4",
+  "version_code": 201,
+  "updated": "2026-12-20 02:11:44",
+  "notice": {
+    "Name": "1",
+    "详情中文": "版本号:V 0.1.7.4\n1.版本迎来重大升级。\n2.增加PVE玩法，闯关获得各种奖励。\n3.增加试炼玩法，获得大量金币和钻石奖励、\n4.升级技能更合理，价格更便宜，技能伤害更高。\n5.词条逻辑重大更新，技能伤害更有性价比。\n6.优化性能，修复若干Bug.",
+    "详情英文": "Version:V 0.1.7.4\n1. Major version upgrade.\n2. Add PVE gameplay, clear stages to obtain various rewards.\n3. Add trial gameplay, obtain large amounts of Gold and Diamond rewards.\n4. Skill upgrades are more reasonable, cheaper, and deal higher skill damage.\n5. Major update to affix logic, making skill damage more cost-effective.\n6. Optimize performance and fix several bugs.",
+    "详情日文": "バージョン:V 0.1.7.4\n1. バージョンが大幅にアップグレードされました。\n2. PVEモードを追加し、ステージクリアで各種報酬を獲得。\n3. 試練モードを追加し、大量のゴールドとダイヤ報酬を獲得。\n4. スキルアップグレードがより合理的になり、価格が安くなり、スキルダメージが高くなりました。\n5. アフィックスロジックを大幅に更新し、スキルダメージのコストパフォーマンスが向上。\n6. パフォーマンスを最適化し、いくつかのバグを修正。",
+    "详情韩文": "버전:V 0.1.7.4\n1. 버전이 대폭 업그레이드되었습니다.\n2. PVE 플레이를 추가하여 스테이지 클리어로 각종 보상을 획득.\n3. 시련 플레이를 추가하여 대량의 골드와 다이아 보상을 획득.\n4. 스킬 업그레이드가 더 합리적이고 가격이 저렴하며 스킬 피해가 더 높아졌습니다.\n5. 옵션 로직을 대폭 업데이트하여 스킬 피해의 가성비가 향상.\n6. 성능을 최적화하고 여러 버그를 수정."
+  },
+  "rewards": [
+    {
+      "ID": "3",
+      "奖励名称": "金币",
+      "奖励数量": 8888
+    },
+    {
+      "ID": "4",
+      "奖励名称": "钻石",
+      "奖励数量": 6666
+    }
+  ]
+}
